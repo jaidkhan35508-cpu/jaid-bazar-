@@ -51,9 +51,13 @@
                                                                                                                                                                   <textarea id="customerAddress" placeholder="पूरा पता"></textarea>
                                                                                                                                                                       <button onclick="placeOrder()">ऑर्डर भेजें</button>
                                                                                                                                                                           <button onclick="closeOrder()">बंद करें</button>
-                                                                                                                                                                            </div>
-
-                                                                                                                                                                              <script type="module" src="script.js"></script>
+                                                                                                                                                                                                                                                                                           <script type="module" src="script.js"></script>
                                                                                                                                                                               </body>
                                                                                                                                                                               </html>
-                                                                                                                                                                              
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("/sw.js");
+  });
+}
+ </script>                                                                                                                                                                             
