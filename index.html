@@ -19,8 +19,22 @@
 
                               <main>
                                   <section id="loginBox" hidden>
-                                        <h2>Admin Login</h2>
-                                              <input id="adminEmail" type="email" placeholder="Admin Email">
+                                        
+ <section id="products">
+  <h2>हमारे सामान</h2>
+
+  <div id="adminPanel" style="display:none;">
+    <h3>नया सामान जोड़ें</h3>
+
+    <input id="productName" placeholder="सामान का नाम">
+    <input id="productPrice" type="number" placeholder="कीमत">
+    <input id="productImage" placeholder="फोटो का लिंक">
+
+    <button id="addProductBtn">सामान जोड़ें</button>
+  </div>
+
+  <div id="productList"></div>
+ </section>                                             <input id="adminEmail" type="email" placeholder="Admin Email">
                                                     <input id="adminPassword" type="password" placeholder="Password">
                                                           <button onclick="login()">Login करें</button>
                                                                 <button onclick="hideLogin()">बंद करें</button>
