@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>JAID BAZAR</title>
+        <link rel="stylesheet" href="styles.css">
+        </head>
+        <body>
+
+          <header>
+              <h1>JAID BAZAR</h1>
+                  <p>आपका अपना ऑनलाइन बाजार</p>
+                      <button id="loginBtn" onclick="showLogin()">Admin Login</button>
+                          <button id="logoutBtn" onclick="logout()" hidden>Logout</button>
+                            </header>
+
+                              <main>
+                                  <section id="loginBox" hidden>
+                                        <h2>Admin Login</h2>
+                                              <input id="adminEmail" type="email" placeholder="Admin Email">
+                                                    <input id="adminPassword" type="password" placeholder="Password">
+                                                          <button onclick="login()">Login करें</button>
+                                                                <button onclick="hideLogin()">बंद करें</button>
+                                                                      <p id="loginMessage"></p>
+                                                                          </section>
+
+                                                                              <section id="adminPanel" hidden>
+                                                                                    <h2>सामान जोड़ें</h2>
+                                                                                          <input id="productName" placeholder="सामान का नाम">
+                                                                                                <input id="productPrice" type="number" placeholder="कीमत ₹">
+                                                                                                      <input id="productImage" placeholder="फोटो का लिंक (वैकल्पिक)">
+                                                                                                            <textarea id="productDescription" placeholder="सामान की जानकारी"></textarea>
+                                                                                                                  <button onclick="addProduct()">सामान जोड़ें</button>
+
+                                                                                                                        <h2>ग्राहकों के ऑर्डर</h2>
+                                                                                                                              <div id="ordersList"></div>
+                                                                                                                                  </section>
+
+                                                                                                                                      <h2>हमारा सामान</h2>
+                                                                                                                                          <div id="productsList">सामान लोड हो रहा है...</div>
+                                                                                                                                            </main>
+
+                                                                                                                                              <div id="orderBox" hidden>
+                                                                                                                                                  <h2>ऑर्डर करें</h2>
+                                                                                                                                                      <p id="selectedProduct"></p>
+                                                                                                                                                          <input id="customerName" placeholder="आपका नाम">
+                                                                                                                                                              <input id="customerPhone" type="tel" placeholder="मोबाइल नंबर">
+                                                                                                                                                                  <textarea id="customerAddress" placeholder="पूरा पता"></textarea>
+                                                                                                                                                                      <button onclick="placeOrder()">ऑर्डर भेजें</button>
+                                                                                                                                                                          <button onclick="closeOrder()">बंद करें</button>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                              <script type="module" src="script.js"></script>
+                                                                                                                                                                              </body>
+                                                                                                                                                                              </html>
+                                                                                                                                                                              
