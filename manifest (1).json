@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "JAID BAZAR",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "JAID BAZAR",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "JAID BAZAR - आपका अपना ऑनलाइन बाजार। यहाँ आप सामान देख सकते हैं और ऑनलाइन ऑर्डर कर सकते हैं।"
+}
